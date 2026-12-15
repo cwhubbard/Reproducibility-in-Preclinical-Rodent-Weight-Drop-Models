@@ -653,11 +653,10 @@ set(gca, 'YTickLabelRotation', 0)
 set(gca, 'TickDir','out')
 %set(gca, 'xtick', '')
 set(gca, 'Box', 'off')
-ylabel('Frequency', 'FontSize',9);
 camroll(-270)
 set(gca, 'xdir', "reverse")
 set(gca, 'yaxislocation', "left")
-%ax1.YAxis.Visible = "off";
+ylabel('Frequency', 'FontSize',9, 'Position', [-12 40 0]);
 ax1.Clipping = "off";
 plot([210 211], [-5 5], 'color', BLACK, 'LineStyle','-','LineWidth',2)
 

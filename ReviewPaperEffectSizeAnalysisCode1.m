@@ -462,8 +462,8 @@ nlp_axes_prep(ax1)
 ylabel('Height of Drop in CM')
 xlabel('Weight of Impactor in Grams','Position',[300 -12])
 title('Height and Weight Parameters', 'Position',[300 305]);
-text(300, 170, "Free Fall-Like WD Models and Rats", "Color", ORANGE)
-text(300, 160, "Free Fall-Like WD Models and Mice", "Color", CYAN)
+text(300, 170, "Free Fall WD Models and Rats", "Color", ORANGE)
+text(300, 160, "Free Fall WD Models and Mice", "Color", CYAN)
 text(300, 150, "Fixed Surface WD Models and Rats", "Color", MAGENTA )
 text(300, 140, "Fixed Surface WD Models and Mice", "Color", GREEN)
 ylim([-2 210])
@@ -555,12 +555,12 @@ nlp_axes_prep(ax1)
 h1 = nlp_hist_stair2(comboweightRatFREE, 0, 600, 7.5, 0);
 h1.Color = ORANGE;
 h1.LineWidth = 2;
-text(200, 75, "Free Fall-Like WD and Rats Impactor Weight Frequencies", 'Color', ORANGE)
+text(200, 75, "Free Fall WD and Rats Impactor Weight Frequencies", 'Color', ORANGE)
 hold on
 h2 = nlp_hist_stair2(comboweightMouseFREE, 0, 600, 7.5, 1);
 h2.Color = CYAN;
 h2.LineWidth = 2;
-text(200, 65, "Free Fall-Like WD and Mice Impactor Weight Frequencies", 'Color', CYAN)
+text(200, 65, "Free Fall WD and Mice Impactor Weight Frequencies", 'Color', CYAN)
 h3 = nlp_hist_stair2(comboweightRatFIXED, 0, 600, 7.5, 1.3);
 h3.Color = MAGENTA;
 h3.LineWidth = 2;
@@ -625,13 +625,13 @@ nlp_axes_prep(ax1)
 h1 = nlp_hist_stair2(comboheightRatFREE, 0, 210, 2.6250, 0);
 h1.Color = ORANGE;
 h1.LineWidth = 2;
-ht1 = text(200, 75, "Free Fall-Like WD and Rats Impactor Height Frequencies", 'Color', ORANGE);
+ht1 = text(200, 75, "Free Fall WD and Rats Impactor Height Frequencies", 'Color', ORANGE);
 ht1.Rotation = 270;
 hold on
 h2 = nlp_hist_stair2(comboheightMouseFREE, 0, 210, 2.6250, 1);
 h2.Color = CYAN;
 h2.LineWidth = 2;
-ht2 = text(200, 65, "Free Fall-Like WD and Mice Impactor Height Frequencies", 'Color', CYAN);
+ht2 = text(200, 65, "Free Fall WD and Mice Impactor Height Frequencies", 'Color', CYAN);
 ht2.Rotation = 270;
 h3 = nlp_hist_stair2(comboheightRatFIXED, 0, 210, 2.6250, 0);
 h3.Color = MAGENTA;
@@ -712,10 +712,10 @@ set(gca, 'YScale', 'log')
 set(gca, 'Yticklabel', {'1' '10' '100' '1000'})
 set(gca, 'xtick', [1 2])
 set(gca, "XTickLabel", {''})
-set(gca, "Xticklabel", {"Free Fall-Like WD" "Fixed Surface WD"})
-title("Impact Num")
-text(1.5, 350, "Free Fall-Like Weight Drop (WD) Models and Rats", "Color", ORANGE)
-text(1.5, 300, "Free Fall-Like Weight Drop (WD) Models and Mice", "Color", CYAN)
+set(gca, "Xticklabel", {"Free Fall WD" "Fixed Surface WD"})
+title("Impact Number")
+text(1.5, 350, "Free Fall Weight Drop (WD) Models and Rats", "Color", ORANGE)
+text(1.5, 300, "Free Fall Weight Drop (WD) Models and Mice", "Color", CYAN)
 text(1.5, 250, "Fixed Surface Weight Drop (WD) Models and Rats", "Color", MAGENTA )
 text(1.5, 200, "Fixed Surface Weight Drop (WD) Models and Mice", "Color", GREEN)
 ylim([0.9 1000])
@@ -745,10 +745,10 @@ ylabel('Impact Number (Linear Scale)')
 set(gca, 'YScale', 'linear')
 set(gca, 'xtick', [1 2])
 set(gca, "XTickLabel", {''})
-set(gca, "Xticklabel", {"Free Fall-Like Weight Drop (WD)" "Fixed Surface Weight Drop (WD)"})
-title("Impact Num")
-text(1.5, 350, "Free Fall-Like WD and Rats", "Color", ORANGE)
-text(1.5, 325, "Free Fall-Like WD and Mice", "Color", CYAN)
+set(gca, "Xticklabel", {"Free Fall Weight Drop (WD)" "Fixed Surface Weight Drop (WD)"})
+title("Impact Number")
+text(1.5, 350, "Free Fall WD and Rats", "Color", ORANGE)
+text(1.5, 325, "Free Fall WD and Mice", "Color", CYAN)
 text(1.5, 300, "Fixed Surface WD and Rats", "Color", MAGENTA )
 text(1.5, 275, "Fixed Surface WD and Mice", "Color", GREEN)
 ylim([-2 400])
@@ -777,7 +777,7 @@ end
 % ylabel('Most Conservative P-Values')
 % set(gca, 'xtick', [1 2])
 % set(gca, "XTickLabel", {''})
-% set(gca, "Xticklabel", {"Free Fall-Like Weight Drop (WD)" "Fixed Surface Weight Drop (WD)"})
+% set(gca, "Xticklabel", {"Free Fall Weight Drop (WD)" "Fixed Surface Weight Drop (WD)"})
 % title("Most Conservative P-Values")
 % hold on
 % for i = 1:length(d)
@@ -804,8 +804,8 @@ ax4 = axes;
 nlp_axes_prep(ax4)
 ylabel("Cohens d Effect Sizes")
 title("Overall Effect Sizes by paradigm (each x-axis value is a behavioral assay or stain)")
-text(25, 15, "Free Fall-Like WD Model and Rats", "Color", ORANGE)
-text(25, 14, "Free Fall-Like WD Model and Mice", "Color", CYAN)
+text(25, 15, "Free Fall WD Model and Rats", "Color", ORANGE)
+text(25, 14, "Free Fall WD Model and Mice", "Color", CYAN)
 text(25, 13, "Fixed Surface WD Model and Rats", "Color", MAGENTA)
 text(25, 12, "Fixed Surface WD Model and Mice", "Color", GREEN)
 text(25, 5, "ignore me I'm just a sanity check")
@@ -828,7 +828,7 @@ for i = 1:length(d)
 end
 plot([0 300], [2 2], 'k-')
 
-%%% under construction: dont delete
+
 
 f5 = figure; %Behavior Paradigms
 nlp_fig_prep(f5, "Portrait")
@@ -836,8 +836,8 @@ ax5 = axes;
 nlp_axes_prep(ax5)
 ylabel("Cohens d Effect Sizes")
 title("Behavioral Effect Sizes")
-text(18, 10, "Free Fall-Like WD Model and Rats", "Color", ORANGE)
-text(18, 9.5, "Free Fall-Like WD Model and Mice", "Color", CYAN)
+text(18, 10, "Free Fall WD Model and Rats", "Color", ORANGE)
+text(18, 9.5, "Free Fall WD Model and Mice", "Color", CYAN)
 text(18, 9, "Fixed Surface WD Model and Rats", "Color", MAGENTA)
 text(18, 8.5, "Fixed Surface WD Model and Mice", "Color", GREEN)
 set(gca, 'xticklabels', NewBehavioral_names)
@@ -1297,8 +1297,8 @@ ax6 = axes;
 nlp_axes_prep(ax6)
 ylabel("Cohens d Effect Sizes")
 title("Stain/Tissue Measure Effect Sizes")
-text(1, 23, "Free Fall-Like WD Model and Rats", "Color", ORANGE)
-text(1, 22, "Free Fall-Like WD Model and Mice", "Color", CYAN)
+text(1, 23, "Free Fall WD Model and Rats", "Color", ORANGE)
+text(1, 22, "Free Fall WD Model and Mice", "Color", CYAN)
 text(1, 21, "Fixed Surface WD Model and Rats", "Color", MAGENTA)
 text(1, 20, "Fixed Surface WD Model and Mice", "Color", GREEN)
 xticks(1:32)
@@ -1805,10 +1805,10 @@ nlp_axes_prep(ax7)
 ylabel('Cohens d Effect Size')
 set(gca, 'xtick', [1 2 3 4])
 set(gca, "XTickLabel", {''})
-set(gca, "Xticklabel", {"Rat Free Fall-Like Models" "Mouse Free Fall-Like Models " "Rat Fixed Surface Models" "Mouse Fixed Surface Models"})
+set(gca, "Xticklabel", {"Rat Free Fall Models" "Mouse Free Fall Models " "Rat Fixed Surface Models" "Mouse Fixed Surface Models"})
 title("Righting Time")
-% text(1.25, 5, "Free Fall-Like Weight Drop (WD) and Rat", "Color", ORANGE)
-% text(1.25, 4.75, "Free Fall-Like Weight Drop (WD) and Mice", "Color", CYAN)
+% text(1.25, 5, "Free Fall Weight Drop (WD) and Rat", "Color", ORANGE)
+% text(1.25, 4.75, "Free Fall Weight Drop (WD) and Mice", "Color", CYAN)
 % text(1.25, 4.5, "Fixed Surface Weight Drop (WD) and Rat", "Color", MAGENTA )
 % text(1.25, 4.25, "Fixed Surface Weight Drop (WD) and Mice", "Color", GREEN)
 ylim([-0.05 6])
@@ -1896,8 +1896,8 @@ nlp_axes_prep(ax8)
 ylabel('Frequency of Timepoints')
 xlabel('Timepoints Linear Scale (Days)')
 title("Post-Injury Assessment Timepoints")
-text(200, 85, "Free Fall-Like WD Models and Rats", "Color", ORANGE)
-text(200, 80, "Free Fall-Like WD Models and Mice", "Color", CYAN)
+text(200, 85, "Free Fall WD Models and Rats", "Color", ORANGE)
+text(200, 80, "Free Fall WD Models and Mice", "Color", CYAN)
 text(200, 75, "Fixed Surface WD Models and Rats", "Color", MAGENTA )
 text(200, 70, "Fixed Surface WD Models and Mice", "Color", GREEN)
 ylim([-2 300])
@@ -1930,8 +1930,8 @@ ylabel('Frequency of Timepoints')
 xlabel('Timepoints Log Scale (Days)')
 set(gca, "XScale", "log")
 title("Post-Injury Assessment Timepoints")
-text(20, 85, "Free Fall-Like WD Models and Rats", "Color", ORANGE)
-text(20, 80, "Free Fall-Like WD Models and Mice", "Color", CYAN)
+text(20, 85, "Free Fall WD Models and Rats", "Color", ORANGE)
+text(20, 80, "Free Fall WD Models and Mice", "Color", CYAN)
 text(20, 75, "Fixed Surface WD Models and Rats", "Color", MAGENTA )
 text(20, 70, "Fixed Surface WD Models and Mice", "Color", GREEN)
 ylim([-2 300])
@@ -1990,8 +1990,8 @@ ylabel('Percentage of Publications Completed')
 xlabel('Timepoints Log Scale (Days)')
 set(gca, "XScale", "log")
 title("Post-Injury Assessment Timepoints")
-text(.001, .85, "Free Fall-Like WD Models and Rats", "Color", ORANGE)
-text(.001, .80, "Free Fall-Like WD Models and Mice", "Color", CYAN)
+text(.001, .85, "Free Fall WD Models and Rats", "Color", ORANGE)
+text(.001, .80, "Free Fall WD Models and Mice", "Color", CYAN)
 text(.001, .75, "Fixed Surface WD Models and Rats", "Color", MAGENTA )
 text(.001, .70, "Fixed Surface WD Models and Mice", "Color", GREEN)
 %ylim([-2 300])
@@ -2013,8 +2013,8 @@ ylabel('Percentage of Publications Completed')
 xlabel('Timepoints Linear Scale (Days)')
 set(gca, "XScale", "linear")
 title("Post-Injury Assessment Timepoints")
-text(175, .85, "Free Fall-Like WD Models and Rats", "Color", ORANGE)
-text(175, .80, "Free Fall-Like WD Models and Mice", "Color", CYAN)
+text(175, .85, "Free Fall WD Models and Rats", "Color", ORANGE)
+text(175, .80, "Free Fall WD Models and Mice", "Color", CYAN)
 text(175, .75, "Fixed Surface WD Models and Rats", "Color", MAGENTA )
 text(175, .70, "Fixed Surface WD Models and Mice", "Color", GREEN)
 %ylim([-2 300])
@@ -2150,8 +2150,8 @@ ylim([-0.25 60])
 title("Kinetic Energy")
 xlabel("Joules")
 ylabel("Frequency")
-text(4, 55, "Free Fall-Like WD Models and Rats", "Color", ORANGE)
-text(4, 50, "Free Fall-Like WD Models and Mice", "Color", CYAN)
+text(4, 55, "Free Fall WD Models and Rats", "Color", ORANGE)
+text(4, 50, "Free Fall WD Models and Mice", "Color", CYAN)
 text(4, 45, "Fixed Surface WD Models and Rats", "Color", MAGENTA )
 text(4, 40, "Fixed Surface WD Models and Mice", "Color", GREEN)
 hold on

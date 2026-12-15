@@ -103,7 +103,8 @@
 % 10 = unblinded manual assessment counting
 % 11 = subjective scoring blinded
 %d.treatment = 1 if a treatment condition; 0 if no treatment condition
-
+%null is sometimes used to describe results based on our conservative
+%interpretation and does not reflect actual significance/non-significance
 
 d(1).title                = "Alqahtani, F., Assiri, M. A., Mohany, M., Imran, I., Javaid, S., Rasool, M. F., Shakeel, W., Sivandzade, F., Alanazi, A. Z., Al-Rejaie, S. S., Alshammari, M. A., Alasmari, F., Alanazi, M. M., & Alamri, F. F. (2020). Coadministration of Ketamine and Perampanel Improves Behavioral Function and Reduces Inflammation in Acute Traumatic Brain Injury Mouse Model. BioMed research international, 2020, 3193725. https://doi.org/10.1155/2020/3193725";
 d(1).task_or_stain        = "OFT"; %task or stain
@@ -15240,6 +15241,9 @@ subject_IHC          = NaN(246, 500);%unblinded
 subject_IHC_blind    = NaN(246, 500);
 unblindCount_IHC     = NaN(246, 500);
 
+%righting time is not given a bias metric because we don't see how righting
+%time can be conducted from the manuscripts herein in a bias-reducing
+%manner.
 
 AnyBlindStep    = NaN(246, 500); %combinding  blind and instr, instru, blind
 AnyLackofBlind  = NaN(246, 500); %combining explicit no blinding and no instument

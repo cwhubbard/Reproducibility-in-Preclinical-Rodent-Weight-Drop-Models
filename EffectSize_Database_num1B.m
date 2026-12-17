@@ -102,6 +102,9 @@
 % 9 = subjective scoring unblinded
 % 10 = unblinded manual assessment counting
 % 11 = subjective scoring blinded
+%There are some commented out blinded value information from before NLP and CWH nailed down the scoring and meaning of scoring, this is not to be
+%considered the official rating; the official rating for blinding is
+%whatever the d( ).biasvalue = __ in the data set.
 %d.treatment = 1 if a treatment condition; 0 if no treatment condition
 %null is sometimes used to describe results based on our conservative
 %interpretation and does not reflect actual significance/non-significance
